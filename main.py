@@ -2,8 +2,8 @@
 #pip install langchain-openai
 #pip instalㅣ streamlit
 
-from dotenv import load_dotenv
-load_dotenv()
+#from dotenv import load_dotenv
+#load_dotenv()
 
 from langchain_openai inport OpenAI
 chat_model=ChatOpenAI()
