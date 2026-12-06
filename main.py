@@ -6,7 +6,7 @@
 #load_dotenv()
 
 from langchain_openai import OpenAI
-chat_model=ChatOpenAI()
+chat_model = ChatOpenAI()
 
 subject="AI"
 result=chat_model.invoke(subject+"에 대한 시를 써줘")
