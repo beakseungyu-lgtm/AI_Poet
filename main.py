@@ -5,7 +5,7 @@
 #from dotenv import load_dotenv
 #load_dotenv()
 
-from langchain_openai import ChatOpenAI
+from langchain_openai import ChatOpenAI("model="gpt-4o-mini")
 chat_model = ChatOpenAI("model="gpt-4o-mini")
 
 subject="AI"
