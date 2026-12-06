@@ -5,12 +5,12 @@
 #from dotenv import load_dotenv
 #load_dotenv()
 
-from langchain_openai import ChatOpenAI("model="gpt-4o-mini")
-chat_model = ChatOpenAI("model="gpt-4o-mini")
+from langchain_openai import ChatOpenAI
+chat_model = ChatOpenAI(model="gpt-4o-mini")
 
-subject="AI"
-result=chat_model.invoke(subject+"에 대한 시를 써줘")
-print(result.content)
+#subject="AI"
+#=chat_model.invoke(subject+"에 대한 시를 써줘")
+#print(result.content)
 
 import streamlit as st
 
@@ -22,3 +22,4 @@ if st.button("시 쓰기"):
     with st.spinner("작성중"):
         result=chat_model.invoke(subject + "에 대한 시를 써줘")
         st.write(result.content)
+        
